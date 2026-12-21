@@ -32,29 +32,21 @@ const attackCategories = [
     { tag: 'Склад боеприпасов',                                labelRu: 'Склад боеприпасов',                  labelEn: 'Ammunition depot' },
     { tag: 'Стоянка грузового транспорта',                     labelRu: 'Стоянка грузового транспорта',       labelEn: 'Truck parking' },
     { tag: 'ППД',                                              labelRu: 'ППД',                                labelEn: 'Permanent deployment point' },
-    { tag: 'Поезда и локомотивы',                              labelRu: 'Поезда и локомотивы',                labelEn: 'Trains and locomotives' }
+    { tag: 'Поезда и локомотивы',                              labelRu: 'Поезда и локомотивы',                labelEn: 'Trains and locomotives' },
+    { tag: 'Административный объект',                           labelRu: 'Административный объект',            labelEn: 'Administrative facility' }
 ];
 
 // Группы атак – каждая группа содержит несколько категорий
 const attackGroups = [
-    {
-        tag: 'group1',
-        labelRu: 'Аэродромы',
-        labelEn: 'Air Bases',
-        categories: [
-            'Аэродром'
-        ]
-    },
     {
         tag: 'group2',
         labelRu: 'Военные базы',
         labelEn: 'Military sites',
         categories: [
             'ППД',
-            'Склад боеприпасов'
-            
-         ]
-        
+            'Склад боеприпасов',
+            'Аэродром'
+          ]
     },
     {
         tag: 'group3',
@@ -84,6 +76,14 @@ const attackGroups = [
         categories: [
             'Стоянка грузового транспорта',
             'Мост'
+        ]
+    },
+    {
+        tag: 'group12',
+        labelRu: 'Офисы',
+        labelEn: 'Offices',
+        categories: [
+            'Административный объект'
         ]
     },
     {
