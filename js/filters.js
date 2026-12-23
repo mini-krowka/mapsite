@@ -14,27 +14,28 @@ const equipmentCategories = [
 ];
 
 // Категории атак (полностью аналогично)
+// tag — оригинальное название (как в данных), shortLabel* — короткое имя для списка фильтра
 const attackCategories = [
-    { tag: 'Объект неустановленного назначения',               labelRu: 'Объект неустановленного назначения', labelEn: 'Unidentified facility' },
-    { tag: 'Предприятие ВПК',                                  labelRu: 'Предприятие ВПК',                    labelEn: 'Defense industry facility' },
-    { tag: 'ЖД инфраструктура',                                labelRu: 'ЖД инфраструктура',                  labelEn: 'Railway infrastructure' },
-    { tag: 'Аэродром',                                         labelRu: 'Аэродром',                           labelEn: 'Airfield' },
-    { tag: 'Предприятие гражданского или двойного назначения', labelRu: 'Предприятие гражданского или двойного назначения', labelEn: 'Civil or dual-use facility' },
-    { tag: 'ПВО, РЛС и ракетное вооружение',                   labelRu: 'ПВО, РЛС и ракетное вооружение',     labelEn: 'Air defense, radar, missile weapons' },
-    { tag: 'Подстанция',                                       labelRu: 'Подстанция',                         labelEn: 'Substation' },
-    { tag: 'Склад',                                            labelRu: 'Склад',                              labelEn: 'Warehouse' },
-    { tag: 'Склад ГСМ',                                        labelRu: 'Склад ГСМ',                          labelEn: 'Fuel depot' },
-    { tag: 'Энергогенерация',                                  labelRu: 'Энергогенерация',                    labelEn: 'Power generation' },
-    { tag: 'Тяговая подстанция',                               labelRu: 'Тяговая подстанция',                 labelEn: 'Traction substation' },
-    { tag: 'Мост',                                             labelRu: 'Мост',                               labelEn: 'Bridge' },
-    { tag: 'Газовая инфраструктура',                           labelRu: 'Газовая инфраструктура',             labelEn: 'Gas infrastructure' },
-    { tag: 'Судно',                                            labelRu: 'Судно',                              labelEn: 'Ship' },
-    { tag: 'Склад боеприпасов',                                labelRu: 'Склад боеприпасов',                  labelEn: 'Ammunition depot' },
-    { tag: 'Стоянка грузового транспорта',                     labelRu: 'Стоянка грузового транспорта',       labelEn: 'Truck parking' },
-    { tag: 'ППД',                                              labelRu: 'ППД',                                labelEn: 'Permanent deployment point' },
-    { tag: 'Поезда и локомотивы',                              labelRu: 'Поезда и локомотивы',                labelEn: 'Trains and locomotives' },
-    { tag: 'Административный объект',                           labelRu: 'Административный объект',            labelEn: 'Administrative facility' },
-    { tag: 'АЗС',                                               labelRu: 'АЗС',                               labelEn: 'Gas station' }
+    { tag: 'Объект неустановленного назначения',               labelRu: 'Объект неустановленного назначения', labelEn: 'Unidentified facility', shortLabelRu: 'Не установлено', shortLabelEn: 'Unknown' },
+    { tag: 'Предприятие ВПК',                                  labelRu: 'Предприятие ВПК',                    labelEn: 'Defense industry facility', shortLabelRu: 'ВПК', shortLabelEn: 'Defense industry' },
+    { tag: 'ЖД инфраструктура',                                labelRu: 'ЖД инфраструктура',                  labelEn: 'Railway infrastructure', shortLabelRu: 'ЖД', shortLabelEn: 'Railways' },
+    { tag: 'Аэродром',                                         labelRu: 'Аэродром',                           labelEn: 'Airfield', shortLabelRu: 'Аэродром', shortLabelEn: 'Airfield' },
+    { tag: 'Предприятие гражданского или двойного назначения', labelRu: 'Предприятие гражданского или двойного назначения', labelEn: 'Civil or dual-use facility', shortLabelRu: 'Гражданское', shortLabelEn: 'Civil industry' },
+    { tag: 'ПВО, РЛС и ракетное вооружение',                   labelRu: 'ПВО, РЛС и ракетное вооружение',     labelEn: 'Air defense, radar, missile weapons', shortLabelRu: 'ПВО, РЛС, ракеты', shortLabelEn: 'AD, radar, missiles' },
+    { tag: 'Подстанция',                                       labelRu: 'Подстанция',                         labelEn: 'Substation', shortLabelRu: 'Подстанция', shortLabelEn: 'Substation' },
+    { tag: 'Склад',                                            labelRu: 'Склад',                              labelEn: 'Warehouse', shortLabelRu: 'Склад', shortLabelEn: 'Warehouse' },
+    { tag: 'Склад ГСМ',                                        labelRu: 'Склад ГСМ',                          labelEn: 'Fuel depot', shortLabelRu: 'ГСМ', shortLabelEn: 'Fuel depot' },
+    { tag: 'Энергогенерация',                                  labelRu: 'Энергогенерация',                    labelEn: 'Power generation', shortLabelRu: 'Энергогенерация', shortLabelEn: 'Power generation' },
+    { tag: 'Тяговая подстанция',                               labelRu: 'Тяговая подстанция',                 labelEn: 'Traction substation', shortLabelRu: 'Тяг. подстанция', shortLabelEn: 'Traction substation' },
+    { tag: 'Мост',                                             labelRu: 'Мост',                               labelEn: 'Bridge', shortLabelRu: 'Мост', shortLabelEn: 'Bridge' },
+    { tag: 'Газовая инфраструктура',                           labelRu: 'Газовая инфраструктура',             labelEn: 'Gas infrastructure', shortLabelRu: 'Газ', shortLabelEn: 'Gas' },
+    { tag: 'Судно',                                            labelRu: 'Судно',                              labelEn: 'Ship', shortLabelRu: 'Судно', shortLabelEn: 'Ship' },
+    { tag: 'Склад боеприпасов',                                labelRu: 'Склад боеприпасов',                  labelEn: 'Ammunition depot', shortLabelRu: 'Боеприпасы', shortLabelEn: 'Ammunition' },
+    { tag: 'Стоянка грузового транспорта',                     labelRu: 'Стоянка грузового транспорта',       labelEn: 'Truck parking', shortLabelRu: 'Грузовики', shortLabelEn: 'Trucks' },
+    { tag: 'ППД',                                              labelRu: 'ППД',                                labelEn: 'Permanent deployment point', shortLabelRu: 'ППД', shortLabelEn: 'PPD' },
+    { tag: 'Поезда и локомотивы',                              labelRu: 'Поезда и локомотивы',                labelEn: 'Trains and locomotives', shortLabelRu: 'Поезда', shortLabelEn: 'Trains' },
+    { tag: 'Административный объект',                           labelRu: 'Административный объект',            labelEn: 'Administrative facility', shortLabelRu: 'Администрация', shortLabelEn: 'Admin' },
+    { tag: 'АЗС',                                               labelRu: 'АЗС',                               labelEn: 'Gas station', shortLabelRu: 'АЗС', shortLabelEn: 'Gas station' }
 ];
 
 // Подпись категории по языку (fallback – сам тег)
@@ -42,9 +43,12 @@ const attackCategoryLabels = {};
 attackCategories.forEach(cat => {
     attackCategoryLabels[cat.tag] = cat;
 });
+// Короткое имя для списка фильтра (fallback – полное имя, затем тег)
 function getAttackCategoryLabel(tag) {
     const cat = attackCategoryLabels[tag];
     if (!cat) return tag;
+    const short = currentLang === 'ru' ? cat.shortLabelRu : cat.shortLabelEn;
+    if (short) return short;
     return currentLang === 'ru' ? cat.labelRu : cat.labelEn;
 }
 
