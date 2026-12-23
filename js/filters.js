@@ -26,7 +26,7 @@ const attackCategories = [
     { tag: 'Склад',                                            labelRu: 'Склад',                              labelEn: 'Warehouse', shortLabelRu: 'Склады', shortLabelEn: 'Warehouse' },
     { tag: 'Склад ГСМ',                                        labelRu: 'Склад ГСМ',                          labelEn: 'Fuel depot', shortLabelRu: 'Склады ГСМ', shortLabelEn: 'Fuel depot' },
     { tag: 'Энергогенерация',                                  labelRu: 'Энергогенерация',                    labelEn: 'Power generation', shortLabelRu: 'Энергогенерация', shortLabelEn: 'Power generation' },
-    { tag: 'Тяговая подстанция',                               labelRu: 'Тяговая подстанция',                 labelEn: 'Traction substation', shortLabelRu: 'Тяг. подстанция', shortLabelEn: 'Traction substation' },
+    { tag: 'Тяговая подстанция',                               labelRu: 'Тяговая подстанция',                 labelEn: 'Traction substation', shortLabelRu: 'Тяговая ПС', shortLabelEn: 'Traction substation' },
     { tag: 'Мост',                                             labelRu: 'Мост',                               labelEn: 'Bridge', shortLabelRu: 'Мосты', shortLabelEn: 'Bridge' },
     { tag: 'Газовая инфраструктура',                           labelRu: 'Газовая инфраструктура',             labelEn: 'Gas infrastructure', shortLabelRu: 'Газовая сеть', shortLabelEn: 'Gas' },
     { tag: 'Судно',                                            labelRu: 'Судно',                              labelEn: 'Ship', shortLabelRu: 'Корабли', shortLabelEn: 'Ship' },
