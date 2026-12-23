@@ -430,12 +430,19 @@ function initAttacksFilter() {
         if (caret) caret.classList.toggle('open', open);
     });
 
-    selectAll.addEventListener('change', () => {
+    // Снимаем предыдущий обработчик (initAttacksFilter вызывается
+    // и при загрузке, и при смене языка — checkbox статичный,
+    // иначе обработчики накапливаются)
+    if (window._attacksSelectAllHandler) {
+        selectAll.removeEventListener('change', window._attacksSelectAllHandler);
+    }
+    window._attacksSelectAllHandler = () => {
         const isChecked = selectAll.checked;
         groupCbs.forEach(cb => { cb.checked = isChecked; cb.indeterminate = false; });
         catCbs.forEach(cb => cb.checked = isChecked);
         syncAttacksFilterState();
-    });
+    };
+    selectAll.addEventListener('change', window._attacksSelectAllHandler);
 
     // Галочка группы: включает/выключает все её категории
     groupCbs.forEach(gcb => {
