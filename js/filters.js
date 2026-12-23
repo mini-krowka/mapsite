@@ -150,7 +150,7 @@ const attackGroups = [
     },
     {
         tag: 'group11',
-        labelRu: 'Не определено',
+        labelRu: 'Другое',
         labelEn: 'Undefined',
         categories: [
             'Объект неустановленного назначения',
