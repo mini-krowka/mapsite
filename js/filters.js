@@ -112,7 +112,7 @@ const attackGroups = [
     },
     {
         tag: 'group7',
-        labelRu: 'Производство',
+        labelRu: 'Предприятия',
         labelEn: 'Factories',
         categories: [
             'Предприятие ВПК',
