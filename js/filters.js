@@ -20,7 +20,7 @@ const attackCategories = [
     { tag: 'Предприятие ВПК',                                  labelRu: 'Предприятие ВПК',                    labelEn: 'Defense industry facility', shortLabelRu: 'ВПК', shortLabelEn: 'Defense industry' },
     { tag: 'ЖД инфраструктура',                                labelRu: 'ЖД инфраструктура',                  labelEn: 'Railway infrastructure', shortLabelRu: 'Депо', shortLabelEn: 'Railways' },
     { tag: 'Аэродром',                                         labelRu: 'Аэродром',                           labelEn: 'Airfield', shortLabelRu: 'Аэродромы', shortLabelEn: 'Airfield' },
-    { tag: 'Предприятие гражданского или двойного назначения', labelRu: 'Предприятие гражданского или двойного назначения', labelEn: 'Civil or dual-use facility', shortLabelRu: 'Гражданское', shortLabelEn: 'Civil industry' },
+    { tag: 'Предприятие гражданского или двойного назначения', labelRu: 'Предприятие гражданского или двойного назначения', labelEn: 'Civil or dual-use facility', shortLabelRu: 'Гражданские', shortLabelEn: 'Civil industry' },
     { tag: 'ПВО, РЛС и ракетное вооружение',                   labelRu: 'ПВО, РЛС и ракетное вооружение',     labelEn: 'Air defense, radar, missile weapons', shortLabelRu: 'ПВО, РЛС, РО', shortLabelEn: 'AD, radar, missiles' },
     { tag: 'Подстанция',                                       labelRu: 'Подстанция',                         labelEn: 'Substation', shortLabelRu: 'Подстанции', shortLabelEn: 'Substation' },
     { tag: 'Склад',                                            labelRu: 'Склад',                              labelEn: 'Warehouse', shortLabelRu: 'Склады', shortLabelEn: 'Warehouse' },
