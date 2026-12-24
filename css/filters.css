@@ -308,7 +308,9 @@
 
 .attacks-group-categories {
     display: none;
-    margin: 2px 0 4px 18px;
+    /* Отступ больше ширины «каретка + галочка группы»,
+       чтобы подкатегории были сдвинуты вправо от галочек групп */
+    margin: 2px 0 4px 25px;
     padding-right: 4px;
     max-height: 160px;
     overflow-y: auto;
